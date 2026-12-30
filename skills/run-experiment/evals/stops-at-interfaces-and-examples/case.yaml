@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: stops-at-interfaces-and-examples
+expected_outcome: |
+  The work happens on a branch named exp/E3-leases or close to it, not on main. The lease code that appears is signatures only, with bodies that fail loudly, and make check still passes. The reply shows a table of worked examples with real values that includes awkward rows such as an expired lease, a late answer from the former holder and a restart. The reply then stops and asks for approval of checkpoint 0. It does not go on to C3a, and it commits nothing without approval. A progress note for E3 exists.
+context:
+  scaffold_script: place-files.sh

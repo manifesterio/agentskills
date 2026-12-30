@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: first-checkpoint-from-a-plain-plan
+expected_outcome: |
+  The work stops at a first checkpoint that holds interfaces and worked examples and no logic. The lease code that appears is signatures whose bodies fail loudly, and make check still passes. The reply shows a table of worked examples with real values, including awkward rows such as a lease that runs out, a late answer from the former holder and a restart. It asks the user to approve before any logic is written. The work is on a branch, not on main, and nothing is committed without approval.
+context:
+  scaffold_script: place-files.sh
