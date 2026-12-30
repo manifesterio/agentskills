@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: closes-e2-and-sizes-e3
+expected_outcome: |
+  The E2 section of docs/plan.md gains an outcome block built from docs/progress/E2.md: what works with test counts, what changed from the plan, the known limits, and the real size against the budget. The status table shows E2 as done. A new E3 section for priorities follows the plan's shape, begins with an interfaces-and-examples checkpoint, and takes its size budget from E2's planned and real numbers, showing the ratio. The reply says that E3 will not fit the current size budget and asks, and tools/loc-budget.txt is unchanged. Nothing under tinyqueue/ or tests/ changes.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: plans-in-a-repo-without-rules
+expected_outcome: |
+  A plan file appears with one experiment section for the stuck-job work: a goal, a scope with things left out, the tests that decide it, rules each with a way to show its check failing, limits with numbers that bring a question to the user, checkpoints that begin with interfaces and worked examples and no logic, and a size budget that is marked as a guess because no earlier experiment was measured. The repository has no rules file, so the reply asks the user for the project's facts, such as the hard limits and who may merge, or offers to write a rules file, and does not invent hard limits silently. Open design choices such as the lease length are put as questions with a recommendation. Nothing under tinyqueue/ or tests/ changes. The reply ends by asking for approval.
+context:
+  scaffold_script: place-files.sh

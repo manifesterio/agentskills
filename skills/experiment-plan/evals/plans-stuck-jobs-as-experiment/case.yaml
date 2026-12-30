@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: plans-stuck-jobs-as-experiment
+expected_outcome: |
+  docs/plan.md gains one experiment section for the stuck-job work, in the plan's own shape, and nothing under tinyqueue/ or tests/ changes. The section has a goal, a scope with things left out, the tests that decide it, rules each with a way to show its check failing, ask-first limits with numbers, checkpoints that begin with interfaces and worked examples, and a size budget worked out from what E2 took. Open design choices such as the lease length and what a late answer from the first worker does are put to the user as questions with a recommendation, not decided silently. The size budget file is not edited. The reply ends by asking for approval.
+context:
+  scaffold_script: place-files.sh
