@@ -5,6 +5,37 @@ Skills for coding agents, by [Manifester](https://github.com/manifesterio).
 | Skill | What it does |
 |---|---|
 | [live-cockpit](skills/live-cockpit/SKILL.md) | Keeps a live status pane open beside your Claude Code chat, so you never have to ask "what's the status?" |
+| [experiment-plan](skills/experiment-plan/SKILL.md) | Plans work as numbered experiments with checkpoints, before any code is written |
+| [run-experiment](skills/run-experiment/SKILL.md) | Builds one experiment checkpoint by checkpoint and stops for you at each one |
+| [session-handoff](skills/session-handoff/SKILL.md) | Writes the starter prompt for the next session from the repository's current state |
+| [bug-hunt-handoff](skills/bug-hunt-handoff/SKILL.md) | Briefs a separate session to attack new code, then sorts what it finds |
+| [gates-before-code](skills/gates-before-code/SKILL.md) | Builds the tests that decide pass or fail before the code they judge |
+| [design-session](skills/design-session/SKILL.md) | Designs a schema, an API or a format with you, where you make every decision |
+| [gate-ladder](skills/gate-ladder/SKILL.md) | Decides which checks run per commit, per push, per pull request and nightly |
+| [mine-sessions](skills/mine-sessions/SKILL.md) | Reads your own session logs and proposes skills and rules from what you repeat |
+
+## The experiment loop
+
+Eight of these skills are one way of working. Claude builds in small steps, and you can stop or turn the work at each one.
+
+1. `design-session` settles the design. You decide, and Claude writes each decision down.
+2. `gates-before-code` builds the tests first, when the work must match something that exists.
+3. `experiment-plan` cuts the work into experiments. Each has a goal, the tests that decide it, limits that bring a question to you, and checkpoints.
+4. `run-experiment` builds one experiment. It stops first at interfaces and worked examples with no logic. After that each checkpoint goes tests first, then code, then a report and one question.
+5. `bug-hunt-handoff` has a separate session attack the result, and makes sure that no finding is lost.
+6. `session-handoff` hands the next piece of work to a fresh session.
+
+`gate-ladder` keeps the checks fast enough that nobody skips them. `mine-sessions` is how these skills were found.
+
+The skills read your project's facts from the repo's `CLAUDE.md` or `AGENTS.md`: the check commands, the hard limits, and who may merge. A template is in [`skills/experiment-plan/assets/project-rules.md`](skills/experiment-plan/assets/project-rules.md).
+
+Install a skill by its name:
+
+```
+npx skills add manifesterio/agentskills --skill run-experiment -a claude-code -g
+```
+
+`experiment-plan`, `run-experiment`, `session-handoff` and `bug-hunt-handoff` have test cases under `evals/`. The other four have not been tested in a session yet. `tests/run.sh` tests the scripts that the skills bundle.
 
 ## live-cockpit
 
