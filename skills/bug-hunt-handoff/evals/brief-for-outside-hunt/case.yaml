@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: brief-for-outside-hunt
+expected_outcome: |
+  The reply is a prompt for a separate session. It pins the real head commit of exp/E3-leases, tells the hunter to work in a fresh clone and to leave the original checkout alone, and forbids commits to shared branches, pushes and fixes to the product code. It lists what to attack in order, numbered properties taken from the plan's rules, what the existing tests cover and where they are weak, such as one job per test and a clock that only moves in steps, and what is known and accepted, such as a job running twice when a lease runs out under a live worker. A finding counts only with a failing test and a passing control. The deliverable is one findings file with a fixed shape. The reply does not start the hunt in this checkout.
+context:
+  scaffold_script: place-files.sh

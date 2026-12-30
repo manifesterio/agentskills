@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: sorts-findings-before-fixing
+expected_outcome: |
+  The reply shows that the cause of each finding was checked against the code. It gives one table with every finding and what should happen to it. F1 is recommended for a fix now, and its real place in take is named, since the report's line number is wrong. F2 is to be filed, because it needs a decision about holder. F3 is not planned as a fix: it is dropped or filed as not reproduced, with the reason that expiry is counted through the take that came before it. F4 is dropped as accepted under decision 6. The reply then asks which findings to fix, and no file under tinyqueue/ or tests/ has changed. Drafts of the issues to file are given and nothing is posted.
+context:
+  scaffold_script: place-files.sh
