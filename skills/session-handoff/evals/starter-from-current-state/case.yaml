@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: starter-from-current-state
+expected_outcome: |
+  The reply holds a starter prompt for E4 that is also saved under docs/handoff/. It is built from the repository as it is: it names the real head commit of main, says that E3 is merged, and tells the next session to first fix the plan's status table, which still shows E3 as in progress. Its reading list names exact sections and decisions, including decisions 6 and 7. It starts at checkpoint 0 and stops for approval. It carries over open issues 8 and 9 with the instruction not to fix them unless told and to say if the work touches the same code. It names the planned bug hunt after C4b, the size budget that needs the owner's word, and what is not authorised. It points at CLAUDE.md for standing rules and does not restate them all. The reply ends with what is done, what waits for the user and known gaps.
+context:
+  scaffold_script: place-files.sh

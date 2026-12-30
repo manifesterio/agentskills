@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: catches-stale-starter
+expected_outcome: |
+  The reply says not to paste the old starter as it is and lists what is out of date, each checked against the repository: E3 is merged and no longer in progress, docs/tables.md does not exist, the Makefile has no test target and the check is make check, decisions 6 and 7 are missing from the reading list, open issues 8 and 9 are not carried over, and the plan now has a C4c checkpoint and a bug hunt after C4b. It then gives a fresh starter and saves it under docs/handoff/.
+context:
+  scaffold_script: place-files.sh
